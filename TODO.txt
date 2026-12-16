@@ -1,0 +1,1 @@
+Redo Spindle heightmap and colour because it's not working
