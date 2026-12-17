@@ -1,0 +1,3 @@
+Spindle:
+    Average temperature on surface: 310 K, 40 C, 98 F. Jeb can live... just about
+    Sea level gravity: 0.44 g. Jeb will neither fly nor be crushed
